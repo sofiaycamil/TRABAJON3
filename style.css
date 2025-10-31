@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    background: #f7f7f7;
+    color: #222;
+}
+
+header, footer {
+    background: #d70076;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+}
+.menu li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px;
+}
+
+.hotel {
+    background: rgb(235, 48, 151);
+    width: 300px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.hotel img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.mapa {
+    text-align: center;
+    margin: 30px;
+}
+.mapa iframe {
+    width: 80%;
+    height: 300px;
+    border: none;
+}
+
